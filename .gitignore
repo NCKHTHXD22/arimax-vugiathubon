@@ -1,0 +1,4 @@
+csharp/backtest/bin/
+csharp/backtest/obj/
+python/outputs/
+__pycache__/
